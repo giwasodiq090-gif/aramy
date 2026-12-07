@@ -58,7 +58,7 @@ const fabrics = [
   },
 ];
 
-const whatsappNumber = "2348067824529git status";
+const whatsappNumber = "2348067824529";
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
