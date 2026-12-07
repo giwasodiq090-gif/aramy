@@ -24,9 +24,9 @@ const fabrics = [
     name: "Alarọdúdú",
     category: "Explore our Alarọdúdú collection",
     images: [
-      "/images/alarodudu/alarodudu-1.jpeg",
-      "/images/alarodudu/alarodudu-2.jpeg",
-      "/images/alarodudu/alarodudu-3.jpeg",
+      "/images/alarodudu/Alarodudu-1.jpeg",
+      "/images/alarodudu/Alarodudu-2.jpeg",
+      "/images/alarodudu/Alarodudu-3.jpeg",
     ],
   },
   {
@@ -58,7 +58,7 @@ const fabrics = [
   },
 ];
 
-const whatsappNumber = "2349122723146";
+const whatsappNumber = "2348067824529git status";
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
